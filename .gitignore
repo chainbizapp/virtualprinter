@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# Emulator output
+received_raw/
+received_images/
+receipt_*.txt
+
+# macOS
+.DS_Store
